@@ -1,0 +1,94 @@
+.about-page {
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+  color: #4a2c2a;
+  background-color: #fdfaf6;
+}
+
+h2, h3 {
+  text-align: center;
+  margin-bottom: 1.2rem;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto 2rem;
+  text-align: center;
+  color: #3e2d28;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem 0;
+}
+
+.value-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+}
+
+.value-card img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 1rem;
+}
+
+.value-card h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  color: #5c3b36;
+}
+
+.why-choose-us ol {
+  max-width: 600px;
+  margin: auto;
+  list-style: none;
+  padding: 0;
+}
+
+.why-choose-us li {
+  font-size: 1.05rem;
+  padding: 0.6rem 0;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+
+@media (max-width: 1024px) {
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-page {
+    padding: 1rem;
+  }
+
+  h2, h3 {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+}

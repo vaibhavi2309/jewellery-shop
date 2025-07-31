@@ -1,0 +1,31 @@
+.welcome-title{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: rgb(83, 15, 7);
+   /*font-family: 'Brush Script MT', cursive;*/
+   font-family: 'Playfair Display',serif;
+}
+.stock-b{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.button{
+    border-radius: 15px;
+    background-color:rgb(251, 213, 166);
+    cursor: pointer;
+}
+.text{
+     color: rgb(83, 15, 7);
+     align-items: center;
+     justify-content: center;
+     padding-top: 1ch;
+     padding-left: 2ch;
+     padding-right: 2ch;
+     font-family: "Segoe UI", "Verdana", sans-serif;
+}
+.gradient{
+   background: linear-gradient(120deg,#e6ccb2,#f1e3d3);
+   
+}

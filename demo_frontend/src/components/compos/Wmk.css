@@ -1,0 +1,69 @@
+.audience-section {
+  padding: 50px 20px;
+  background-color: #fffaf4;
+  text-align: center;
+}
+
+.audience-title {
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-family: 'Brush Script MT', cursive;
+  color: #bba07d;
+}
+
+.audience-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 0 10px;
+}
+
+.audience-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.audience-card:hover {
+  transform: scale(1.03);
+}
+
+.audience-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  height: 300px;
+}
+
+.audience-overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.8);
+  width: 100%;
+  padding: 15px;
+  text-align: center;
+  font-size: 20px;
+  color: #5b4227;
+  font-weight: bold;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Mobile responsive tweak */
+@media (max-width: 600px) {
+  .audience-img {
+    height: 200px;
+  }
+
+  .audience-title {
+    font-size: 26px;
+  }
+
+  .audience-overlay {
+    font-size: 16px;
+    padding: 10px;
+  }
+}

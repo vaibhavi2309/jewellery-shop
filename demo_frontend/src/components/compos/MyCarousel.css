@@ -1,0 +1,48 @@
+
+
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 1rem;
+  border-radius: 12px;
+  color: #fff;
+}
+
+.carousel-caption h5  {
+  font-family: 'Playfair Display',serif;
+  font-size: 2rem;
+  font-weight: bold;
+  color: rgb(248, 239, 239);
+}
+
+.carousel-caption p {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: rgb(248, 246, 246);
+}
+
+
+@media (max-width: 768px) {
+  .carousel-caption {
+    padding: 0.5rem;
+  }
+
+  .carousel-caption h5 {
+    font-size: 1.5rem;
+  }
+
+  .carousel-caption p {
+    font-size: 0.9rem;
+  }
+}
+
+.carousel img {
+  object-fit: cover;
+  height: 500px;
+}
+
+
+@media (max-width: 768px) {
+  .carousel img {
+    height: 300px;
+  }
+}

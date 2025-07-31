@@ -1,0 +1,45 @@
+.featured-section {
+  padding: 60px 20px;
+  background-color: #fffdf8;
+  text-align: center;
+}
+
+.featured-title {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 34px;
+  margin-bottom: 40px;
+  color: #bfa37c;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.featured-card {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  background-color: white;
+  cursor: pointer;
+}
+
+.featured-card:hover {
+  transform: translateY(-5px);
+}
+
+.featured-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.featured-caption {
+  padding: 12px;
+  font-size: 18px;
+  font-weight: 500;
+  background-color: #f8f5f0;
+  color: #5c4523;
+}

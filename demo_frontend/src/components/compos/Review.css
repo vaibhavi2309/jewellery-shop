@@ -1,0 +1,60 @@
+.soft-review-section {
+  background: #fffaf4;
+  padding: 60px 20px;
+  font-family: 'Georgia', serif;
+  text-align: center;
+}
+
+.soft-review-title {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 36px;
+  color: #b4874b;
+  margin-bottom: 50px;
+}
+
+.soft-review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 800px;
+  margin: auto;
+  padding: 0 10px;
+}
+
+.soft-review {
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #5a4331;
+  position: relative;
+}
+
+.soft-review::before {
+  content: "❝";
+  font-size: 40px;
+  color: #dfcba2;
+  position: absolute;
+  top: -20px;
+  left: -10px;
+}
+
+.soft-review-author {
+  margin-top: 15px;
+  color: #937a60;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+
+@media (max-width: 600px) {
+  .soft-review-title {
+    font-size: 28px;
+  }
+  .soft-review {
+    font-size: 16px;
+  }
+}
+.avatar {
+  width: 50px;
+  border-radius: 50%;
+}

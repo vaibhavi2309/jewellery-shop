@@ -1,0 +1,50 @@
+.offers-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem 1rem;
+  font-family: 'Georgia', serif;
+}
+
+.offers-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #4b2e2e;
+  font-weight: bold;
+}
+.accordion details {
+  background-color: #fff9f0;
+  border: 1px solid #f0e6d6;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.accordion summary {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #7a4f3d;
+  cursor: pointer;
+}
+
+.accordion summary:hover {
+  color: #c09260;
+}
+
+.accordion p {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+@media (max-width: 600px) {
+  .offers-title {
+    font-size: 1.5rem;
+  }
+
+  .accordion summary {
+    font-size: 1rem;
+  }
+}

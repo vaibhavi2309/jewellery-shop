@@ -1,0 +1,80 @@
+.rakhi-section {
+  padding: 40px 20px;
+  background-color: #fff4f4;
+}
+
+.rakhi-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 20px;
+  font-family: 'Brush Script MT', cursive;
+  color: #b87d4b;
+}
+
+.rakhi-scroll {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 20px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+}
+
+.rakhi-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.rakhi-scroll::-webkit-scrollbar-thumb {
+  background: #bba07d;
+  border-radius: 10px;
+}
+
+.rakhi-card {
+  min-width: 220px;
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.rakhi-card:hover {
+  transform: scale(1.05);
+}
+
+.rakhi-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.rakhi-name {
+  padding: 10px 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #5e3e2c;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Mobile media queries */
+@media (max-width: 600px) {
+  .rakhi-title {
+    font-size: 24px;
+  }
+
+  .rakhi-card {
+    min-width: 160px;
+  }
+
+  .rakhi-img {
+    height: 140px;
+  }
+
+  .rakhi-name {
+    font-size: 14px;
+  }
+}
